@@ -1,0 +1,264 @@
+  <table width="100%" border="1">
+    <tbody>
+      <tr>
+        <td> Repository</td>
+        <td>Originator/supporters</td>
+        <td>Status </td>
+        <td>Implemented in </td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/web-share">Web Share (client)</a></td>
+        <td>Google, Mozilla </td>
+        <td>Active</td>
+        <td>Chrome (experimental) </td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/auxclick">Auxclick</a></td>
+        <td>Google </td>
+        <td>x </td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/shape-detection-api">shape-detection-api</a></td>
+        <td>Google, Mozilla</td>
+        <td>Active<br></td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/animation-worklet">animation-worklet</a></td>
+        <td>Google</td>
+        <td>Active </td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/ViewportAPI">ViewportAPI</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/hsts-priming">hsts-priming</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/cors-rfc1918">cors-rfc1918</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/isolation">isolation</a></td>
+        <td>google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/origin-policy">origin-policy</a> </td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/modality">modality</a></td>
+        <td>JQuery foundation, Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/BackgroundSync">BackgroundSync</a></td>
+        <td>Google, Mozilla</td>
+        <td> Active</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/async-cookies-api">async-cookies-api</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/IntersectionObserver">IntersectionObserver</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/InputDeviceCapabilities">InputDeviceCapabilities</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/EventListenerOptions">EventListenerOptions</a></td>
+        <td>Google</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/CSS-Parser-API">CSS-Parser-API</a></td>
+        <td>Google</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/inert">inert</a></td>
+        <td>Alice, Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/netinfo">netinfo</a></td>
+        <td>Mozilla, Google</td>
+        <td> Sleeping</td>
+        <td>Chrome </td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/ResizeObserver">ResizeObserver</a></td>
+        <td>Mozilla, Community</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/interventions">interventions</a></td>
+        <td>?</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/webusb">webusb</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/mediasession">mediasession</a></td>
+        <td>Google, Mozilla</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/user-gesture-nav">user-gesture-nav</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/reporting">reporting</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/feature-policy">feature-policy</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/entries-api">entries-api</a></td>
+        <td>Google, Mozilla
+          <br>
+        </td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/network-error-logging">network-error-logging</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/server-timing">server-timing</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/frame-timing">frame-timing</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/media-capabilities">media-capabilities</a></td>
+        <td>Google</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/ContentPerformancePolicy">ContentPerformancePolicy</a></td>
+        <td>Akamai</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/img-conversion">img-conversion</a></td>
+        <td>Community, Mozilla</td>
+        <td> Sleeping</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/web-share-target">web-share-target</a></td>
+        <td>Google</td>
+        <td> Active</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/media-playback-quality">media-playback-quality</a></td>
+        <td>Google</td>
+        <td> New</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/writable-files">writable-files</a></td>
+        <td>?</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/historical-paymentrequest">Paymentrequest</a></td>
+        <td> Community</td>
+        <td> Graduated<br></td>
+        <td>Chrome </td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/content-size">content-size</a></td>
+        <td>?</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/get-installed-related-apps">get-installed-related-apps</a></td>
+        <td>Google, Mozilla</td>
+        <td> Active</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/indexed-db-observers">indexed-db-observers</a></td>
+        <td>?</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/directory-upload">directory-upload</a></td>
+        <td>Microsoft, Mozilla, Google</td>
+        <td> Active</td>
+        <td>Chrome, Firefox </td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/WICG/a11yapi">a11yapi</a></td>
+        <td>Mozilla, Google, </td>
+        <td> Active</td>
+        <td>&nbsp;</td>
+      </tr>
+      <tr>
+        <td>?</td>
+        <td>?</td>
+        <td>?</td>
+        <td>&nbsp;</td>
+      </tr>
+    </tbody>
+  </table>
