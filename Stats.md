@@ -1,4 +1,4 @@
-<table width="100%" border="1">
+  <table width="100%" border="1">
     <tbody>
       <tr>
         <td> Repository</td>
@@ -9,7 +9,7 @@
       </tr>
       <tr>
         <td><a href="https://github.com/WICG/web-share">Web Share (client)</a></td>
-        <td>&nbsp;</td>
+        <td><a href="https://discourse.wicg.io/t/web-share-api-for-sharing-content-to-arbitrary-destination/1561">Discourse</a> </td>
         <td>Google, Mozilla </td>
         <td>Active</td>
         <td>Chrome (experimental) </td>
@@ -23,7 +23,7 @@
       </tr>
       <tr>
         <td><a href="https://github.com/WICG/shape-detection-api">shape-detection-api</a></td>
-        <td>&nbsp;</td>
+        <td><a href="https://discourse.wicg.io/t/rfc-proposal-for-face-detection-api/1642">Discourse</a> </td>
         <td>Google, Mozilla</td>
         <td>Active<br></td>
         <td>&nbsp;</td>
@@ -51,7 +51,7 @@
       </tr>
       <tr>
         <td><a href="https://github.com/WICG/cors-rfc1918">cors-rfc1918</a></td>
-        <td>&nbsp;</td>
+        <td><a href="https://discourse.wicg.io/t/transfer-cors-rfc1918-and-hsts-priming-to-wicg/1726">Discourse</a></td>
         <td>Google</td>
         <td>?</td>
         <td>&nbsp;</td>
@@ -86,7 +86,7 @@
       </tr>
       <tr>
         <td><a href="https://github.com/WICG/async-cookies-api">async-cookies-api</a></td>
-        <td>&nbsp;</td>
+        <td><a href="https://discourse.wicg.io/t/rfc-proposal-for-an-asynchronous-cookies-api/1652">Discourse</a></td>
         <td>Google</td>
         <td>?</td>
         <td>&nbsp;</td>
@@ -292,7 +292,7 @@
       <tr>
         <td><a href="https://github.com/WICG/a11yapi">a11yapi</a></td>
         <td>&nbsp;</td>
-        <td>Mozilla, Google, </td>
+        <td>Mozilla, Google</td>
         <td> Active</td>
         <td>&nbsp;</td>
       </tr>
