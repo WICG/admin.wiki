@@ -115,7 +115,7 @@
       <tr>
         <td><a href="https://github.com/WICG/CSS-Parser-API">CSS-Parser-API</a></td>
         <td><a href="https://discourse.wicg.io/t/move-css-houdini-parser-api-to-wicg/1502">Discourse</a> </td>
-        <td> Microsoft<br></td>
+        <td> Microsoft, Google, Houdini TF</td>
         <td>&nbsp;</td>
         <td>&nbsp;</td>
       </tr>
