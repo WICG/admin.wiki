@@ -264,7 +264,7 @@
       <tr>
         <td><a href="https://github.com/WICG/content-size">content-size</a></td>
         <td>&nbsp;</td>
-        <td>?</td>
+        <td>Google</td>
         <td>?</td>
         <td>&nbsp;</td>
       </tr>
