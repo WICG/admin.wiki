@@ -250,8 +250,8 @@
       <tr>
         <td><a href="https://github.com/WICG/writable-files">writable-files</a></td>
         <td>&nbsp;</td>
-        <td>?</td>
         <td>Google</td>
+        <td></td>
         <td>&nbsp;</td>
       </tr>
       <tr>
