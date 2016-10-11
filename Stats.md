@@ -257,7 +257,7 @@
       <tr>
         <td><a href="https://github.com/WICG/historical-paymentrequest">Paymentrequest</a></td>
         <td><a href="https://discourse.wicg.io/t/rfc-proposal-for-new-web-payments-api/1100">Discourse</a></td>
-        <td> Community</td>
+        <td> Community, Web Payments IG, Google</td>
         <td> Graduated<br></td>
         <td>Chrome </td>
       </tr>
