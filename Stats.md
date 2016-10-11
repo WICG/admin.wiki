@@ -136,7 +136,7 @@
       <tr>
         <td><a href="https://github.com/WICG/ResizeObserver">ResizeObserver</a></td>
         <td><a href="https://discourse.wicg.io/t/transfering-resizeobserver-to-the-wicg/1378">Discourse</a> </td>
-        <td>Mozilla, Community</td>
+        <td>Mozilla, Google, Community</td>
         <td>?</td>
         <td>&nbsp;</td>
       </tr>
