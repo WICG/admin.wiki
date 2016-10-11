@@ -278,7 +278,7 @@
       <tr>
         <td><a href="https://github.com/WICG/indexed-db-observers">indexed-db-observers</a></td>
         <td>&nbsp;</td>
-        <td>?</td>
+        <td>Google</td>
         <td>?</td>
         <td>&nbsp;</td>
       </tr>
