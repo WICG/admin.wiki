@@ -1,0 +1,9 @@
+Steps for WICG Admin and for Github user: 
+
+ 1. Make sure they are WICG Members and have signed IPR agreement ([join](https://www.w3.org/community/wicg/)). 
+ 1. Invite the repo owner to the WICG - through the [people interface](https://github.com/orgs/WICG/people). Add them to the "collaborator" group. 
+ 1. Once they accept the invite, ask the user to transfer the repo over. This is done in the repository settings, under "danger zone".   
+ 1. Add the user back as "admin", through the repository interface. 
+ 1. Add the repo to the [repo manager](https://labs.w3.org/hatchery/repo-manager/).
+
+Done. 
