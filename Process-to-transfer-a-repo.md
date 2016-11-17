@@ -5,4 +5,4 @@ Steps for WICG Admin and for Github user (repo owner):
  1. Admin: Once the user accepts the invite, ask the user to transfer the repo over. This is done in the repository settings, under "danger zone".   
  1. Admin: Add the user back as "admin", through the repository interface. 
  1. Admin: Add the repo to the [repo manager](https://labs.w3.org/hatchery/repo-manager/).
- 1. Admin + User: 🍻.
+ 1. Admin + User: go have a drink 🍻!
