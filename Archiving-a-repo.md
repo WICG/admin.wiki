@@ -9,3 +9,4 @@ If a group takes an incubation, but decides not to take the repository, then it'
 1. Replace the redirect code in index.html file
 1. `git push` all that up to wicg.github.io. 
 1. Update the [WICG Tracking sheet](https://docs.google.com/spreadsheets/d/1K2EtkvKXMDk_h2goR34uMIWmw1LfPhIi-QAJHcQBP_4/edit?usp=sharing) 
+1. Check [biblio.js](https://github.com/WICG/admin/blob/gh-pages/biblio.json) - remove entry for spec if there. 
