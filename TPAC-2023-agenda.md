@@ -10,6 +10,8 @@ These meetings are bound by the [W3C Code of Ethics and Professional Conduct](ht
 All times are in Central European Summer Time (CEST). This is UTC +2 hours.
 
 ## Monday 11
+Meet in Santa Cruz, Level -1. Meeting information (Zoom, etc.) is in the [WICG calendar for Monday](https://www.w3.org/events/meetings/ecf8a366-9b69-4e3d-af0d-a870c17c1dd3/).
+
 * 14:30 Isolated Webapps (60 mins)
 * 15:30 Attribution Reporting API (60 mins)
 * 16:30 Break
@@ -18,14 +20,19 @@ All times are in Central European Summer Time (CEST). This is UTC +2 hours.
 * 18:30 Meeting ends
 
 ## Tuesday 12
+Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in the [WICG calendar for Tuesday](https://www.w3.org/events/meetings/91254a8b-5e32-45af-8af5-969b877b6eb1/).
+
 * 14:30 Protected Audience API (60 mins)
 * 15:30 Fenced Frames (60 mins)
 * 16:30 Meeting ends
 
 ## Friday 15
+Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in the [WICG calendar for Friday](https://www.w3.org/events/meetings/5b742811-e535-420a-aeb0-c6d3fec0b7f8/).
+
 * 14:30 Computed Accessible Node (60 mins)
 * 15:30 Shape Detection API (60 mins)
 * 16:30 Meeting ends
+
 ## Managing meetings
 
 In the absence of a WICG Chair for your meeting, participants should self-assign someone to chair the meeting. Please use the following as a guide to run
