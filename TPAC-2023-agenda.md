@@ -31,7 +31,9 @@ Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in th
 
 * 14:30 Computed Accessible Node (60 mins)
 * 15:30 Shape Detection API (60 mins)
-* 16:30 Meeting ends
+* 16:30 Break
+* 17:00 File System (60 mins)
+* 18:00 Meeting ends
 
 ## Managing meetings
 
