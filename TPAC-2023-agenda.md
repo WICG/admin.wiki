@@ -13,7 +13,7 @@ All times are in Central European Summer Time (CEST). This is UTC +2 hours.
 Meet in Santa Cruz, Level -1. Meeting information (Zoom, etc.) is in the [WICG calendar for Monday](https://www.w3.org/events/meetings/ecf8a366-9b69-4e3d-af0d-a870c17c1dd3/).
 
 * 14:30 Isolated Webapps (60 mins)
-* 15:30 Attribution Reporting API (60 mins)
+* 15:30 Protected Audience API (60 mins)
 * 16:30 Break
 * 17:00 Low-level device API (60 mins)
 * 18:00 First Party Sets (30 mins)
@@ -22,7 +22,7 @@ Meet in Santa Cruz, Level -1. Meeting information (Zoom, etc.) is in the [WICG c
 ## Tuesday 12
 Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in the [WICG calendar for Tuesday](https://www.w3.org/events/meetings/91254a8b-5e32-45af-8af5-969b877b6eb1/).
 
-* 14:30 Protected Audience API (60 mins)
+* 14:30 Attribution Reporting API (60 mins)
 * 15:30 Fenced Frames (60 mins)
 * 16:30 Meeting ends
 
