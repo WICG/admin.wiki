@@ -12,7 +12,7 @@ All times are in Central European Summer Time (CEST). This is UTC +2 hours.
 ## Monday 11
 Meet in Santa Cruz, Level -1. Meeting information (Zoom, etc.) is in the [WICG calendar for Monday](https://www.w3.org/events/meetings/ecf8a366-9b69-4e3d-af0d-a870c17c1dd3/).
 
-* 14:30 Low-level device API (60 mins)
+* 14:30 Low-level device API (60 mins) [Minutes](https://docs.google.com/document/d/1PVkuF0g0pUj5NTQzUcpglSsOfwoOa_AZM-S7EJ5ZAbU/edit)
 * 15:30  First Party Sets (30 mins)
 * 16:00 - 
 * 16:30 Break
