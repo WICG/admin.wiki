@@ -25,7 +25,7 @@ Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in th
 * 14:30 Attribution Reporting API (60 mins)
 * 15:30 Fenced Frames (60 mins)
 * 16:30 Break
-17:00 Isolated Webapps (60 mins)
+* 17:00 Isolated Webapps (60 mins)
 
 ## Friday 15
 Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in the [WICG calendar for Friday](https://www.w3.org/events/meetings/5b742811-e535-420a-aeb0-c6d3fec0b7f8/).
