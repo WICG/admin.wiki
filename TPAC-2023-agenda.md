@@ -16,7 +16,7 @@ Meet in Santa Cruz, Level -1. Meeting information (Zoom, etc.) is in the [WICG c
 * 15:30  First Party Sets (30 mins) [Minutes](https://docs.google.com/document/d/10dMVqt2x8otohdJx4AZYccdX5Hp_lrxlT7QAO2adcfE/edit)
 * 16:00 - 
 * 16:30 Break
-* 17:00 Protected Audience API (60 mins)
+* 17:00 Protected Audience API (60 mins) [Minutes](https://docs.google.com/document/d/1Kr0hpfQ_Q1LX1aN00D5k_09yV_a7WE9RSn69nS3nZho/edit)
 * 18:00 Meeting ends
 
 ## Tuesday 12
