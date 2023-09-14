@@ -13,7 +13,7 @@ All times are in Central European Summer Time (CEST). This is UTC +2 hours.
 Meet in Santa Cruz, Level -1. Meeting information (Zoom, etc.) is in the [WICG calendar for Monday](https://www.w3.org/events/meetings/ecf8a366-9b69-4e3d-af0d-a870c17c1dd3/).
 
 * 14:30 Low-level device API (60 mins) [Minutes](https://docs.google.com/document/d/1PVkuF0g0pUj5NTQzUcpglSsOfwoOa_AZM-S7EJ5ZAbU/edit)
-* 15:30  First Party Sets (30 mins) [Minutes](https://docs.google.com/document/d/10dMVqt2x8otohdJx4AZYccdX5Hp_lrxlT7QAO2adcfE/edit)
+* 15:30  First Party Sets (30 mins) [Minutes](https://github.com/WICG/first-party-sets/blob/main/meetings/09-11-2023-TPAC-minutes.md)
 * 16:00 - 
 * 16:30 Break
 * 17:00 Protected Audience API (60 mins) [Minutes](https://github.com/WICG/turtledove/blob/main/meetings/2023-09-11-Protected-Audience-TPAC-notes.md)
