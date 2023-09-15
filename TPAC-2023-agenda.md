@@ -30,8 +30,8 @@ Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in th
 ## Friday 15
 Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in the [WICG calendar for Friday](https://www.w3.org/events/meetings/5b742811-e535-420a-aeb0-c6d3fec0b7f8/).
 
-* 14:30 Computed Accessible Node (60 mins)
-* 15:30 Shape Detection API (60 mins)
+* 14:30 Computed Accessible Node (60 mins) https://www.w3.org/2023/09/15-wicg-minutes.html
+* 15:30 Shape Detection API (60 mins) https://www.w3.org/2023/09/15-wicg-minutes.html
 * 16:30 Break
 * 17:00 File System (60 mins) [Notes](https://docs.google.com/document/d/16Q5L4WckLiTf_hzl2mcNxHScvdvlqMjBuc9uJ4OedjM/edit?usp=sharing)
 * 18:00 Meeting ends
