@@ -33,7 +33,7 @@ Meet in Santa Cruz, Level -1. Meeting information (Zoom etc.) is available in th
 * 14:30 Computed Accessible Node (60 mins) [Minutes](https://www.w3.org/2023/09/15-wicg-minutes.html)
 * 15:30 Shape Detection API (60 mins) [Minutes](https://www.w3.org/2023/09/15-wicg-minutes.html)
 * 16:30 Break
-* 17:00 File System (60 mins) [Notes](https://docs.google.com/document/d/16Q5L4WckLiTf_hzl2mcNxHScvdvlqMjBuc9uJ4OedjM/edit?usp=sharing)
+* 17:00 File System (60 mins) [Slides](https://docs.google.com/presentation/d/1ouEXjfvkxM9WJmTg22Fb_qwMjXeOrZG1Aa3p97Fj3j0/edit#slide=id.p) [Notes](https://docs.google.com/document/d/16Q5L4WckLiTf_hzl2mcNxHScvdvlqMjBuc9uJ4OedjM/edit?usp=sharing)
 * 18:00 Meeting ends
 
 ## Managing meetings
